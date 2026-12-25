@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="res/mipmap-xxxhdpi/ic_launcher.png" width="112" alt="AndroidRar Logo" />
+<img src="res/mipmap-xxxhdpi/androidrar_icon.png" width="112" alt="AndroidRar Logo" />
 
 # AndroidRar
 
